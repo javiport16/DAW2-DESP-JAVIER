@@ -1,0 +1,12 @@
+=== FECHA Y HOST ===
+Sun Dec  6 17:54:08 UTC 2026
+ftp-javiport16
+=== USUARIOS Y GRUPOS ===
+uid=1002(ftp_javiport16) gid=1002(ftp_javiport16) groups=1002(ftp_javiport16),100(users),1001(grupo_javiport16)
+grupo_javiport16:x:1001:ftp_javiport16
+=== PUERTOS EN ESCUCHA ===
+tcp   LISTEN 0      4096              0.0.0.0:22        0.0.0.0:*    users:(("sshd",pid=7502,fd=3),("systemd",pid=1,fd=89))
+tcp   LISTEN 0      4096                 [::]:22           [::]:*    users:(("sshd",pid=7502,fd=4),("systemd",pid=1,fd=90))
+tcp   LISTEN 0      32                      *:21              *:*    users:(("vsftpd",pid=8044,fd=3))                      
+=== ESTADO SERVICIO VSFTPD ===
+active
